@@ -1,0 +1,7 @@
+Viagem de Dezembro - app offline
+
+1. Descompacte este zip numa pasta.
+2. Publique a pasta: no Netlify (app.netlify.com/drop, arraste a pasta) ou no GitHub Pages.
+3. No Android, abra o endereço no Chrome, menu (3 pontinhos) > Instalar app.
+4. Abra uma vez com internet; depois funciona offline.
+5. As edições ficam salvas neste celular. Use Exportar backup no rodapé da página.
